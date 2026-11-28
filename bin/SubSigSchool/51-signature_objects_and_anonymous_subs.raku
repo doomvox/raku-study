@@ -32,7 +32,7 @@ say "---";
 
     say $stuff.signature;  # ($a, $b)
 
-    $stuff.^methods>>.name.grep(!/<anon>/);
+    $stuff.^methods>>.name.grep({!/<anon>/});
   
 }
 
