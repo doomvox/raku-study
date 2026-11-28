@@ -21,19 +21,10 @@ use v6.d;
 
 say "---";
 
-# sub thing  &$sig  {
-#      say "the first thing: $a";
-#      say "the other thing: $b";
-# }
-
-# stuff( "alpha", "omega" );
-
-# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku
-# Missing block
-# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku:91
-
-
-
-# my &c = sub { say "Look ma, no name!" }
+my &c = sub { say "Look ma, no name!" }
 # c;     # OUTPUT: «Look ma, no name!␤» 
  
+my &stuff = ( $a, $b ) {
+    say "the first stuff: $a";
+    say "the other stuff: $b";
+}
