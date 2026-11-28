@@ -27,4 +27,22 @@ say "---";
         say "the other stuff: $b";
     }
     $stuff.("dust", "bunnies");
+# the first stuff: dust
+# the other stuff: bunnies
+
+    say $stuff.signature;
+
 }
+
+say "---";
+
+# { 
+#     my $stuff = sub ( $a, $b ) {
+#         say "the first stuff: $a";
+#         say "the other stuff: $b";
+#     }
+#     $stuff.("dust", "bunnies");
+# # the first stuff: dust
+# # the other stuff: bunnies
+
+# }
