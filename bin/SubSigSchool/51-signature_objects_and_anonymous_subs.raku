@@ -32,7 +32,7 @@ say "---";
 
     say $stuff.signature;  # ($a, $b)
 
-    say $stuff.^methods>>.name;
+    say $stuff.^methods>>.name.split(' ');
   
 }
 
