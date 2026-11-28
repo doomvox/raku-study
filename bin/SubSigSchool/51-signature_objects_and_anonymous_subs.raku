@@ -21,10 +21,10 @@ use v6.d;
 
 say "---";
 
-my &c = sub { say "Look ma, no name!" }
-# c;     # OUTPUT: «Look ma, no name!␤» 
- 
-my &stuff = ( $a, $b ) {
-    say "the first stuff: $a";
-    say "the other stuff: $b";
+{ 
+    my $stuff = ( $a, $b ) {
+        say "the first stuff: $a";
+        say "the other stuff: $b";
+    }
+    $stuff.("dust", "bunnies");
 }
