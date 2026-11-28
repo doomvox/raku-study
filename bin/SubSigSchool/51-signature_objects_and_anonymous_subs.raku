@@ -9,11 +9,13 @@
 use v6.d;
 # use v6.e.PREVIEW;
 
-sub stuff ( $a, $b ) {
-    say "the first stuff: $a";
-    say "the other stuff: $b";
+{
+    sub stuff ( $a, $b ) {
+        say "the first stuff: $a";
+        say "the other stuff: $b";
+    }
+    stuff('Huginn', 'Muninn');
 }
-stuff('Huginn', 'Muninn');
 
 
 # sub thing  &$sig  {
