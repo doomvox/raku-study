@@ -16,7 +16,10 @@ use v6.d;
     }
     stuff('Huginn', 'Muninn');
 }
+# the first stuff: Huginn
+# the other stuff: Muninn
 
+say "---";
 
 # sub thing  &$sig  {
 #      say "the first thing: $a";
