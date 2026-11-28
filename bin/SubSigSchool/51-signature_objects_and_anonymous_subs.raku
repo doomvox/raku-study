@@ -13,8 +13,7 @@ sub stuff ( $a, $b ) {
     say "the first stuff: $a";
     say "the other stuff: $b";
 }
-stuff( 'mugin', '' );
-
+stuff('Huginn', 'Muninn');
 
 
 # sub thing  &$sig  {
