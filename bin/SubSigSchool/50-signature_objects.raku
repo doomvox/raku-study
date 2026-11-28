@@ -24,7 +24,7 @@ stuff( "hey", "ho" );
 my $sig = :($a, $b);
 
 # sub thing ( $sig ) {
-#     say "the first thing: $a";
+k#     say "the first thing: $a";
 #     say "the other thing: $b";
 # }
 
