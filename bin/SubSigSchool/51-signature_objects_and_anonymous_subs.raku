@@ -44,8 +44,8 @@ say "---";
     }
     $stuff.signature = $sig
 
-    $stuff.("dust", "bunnies");
-# the first stuff: dust
-# the other stuff: bunnies
+    $stuff.("able", "baker");
+    # the first stuff: dust
+    # the other stuff: bunnies
 
 }
