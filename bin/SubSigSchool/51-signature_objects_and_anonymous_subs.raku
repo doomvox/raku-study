@@ -31,6 +31,6 @@ use v6.d;
 
 
 
-my &c = sub { say "Look ma, no name!" }
-c;     # OUTPUT: «Look ma, no name!␤» 
+# my &c = sub { say "Look ma, no name!" }
+# c;     # OUTPUT: «Look ma, no name!␤» 
  
