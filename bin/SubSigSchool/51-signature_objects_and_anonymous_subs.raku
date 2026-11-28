@@ -22,7 +22,7 @@ use v6.d;
 say "---";
 
 { 
-    my $stuff = ( $a, $b ) {
+    my $stuff = sub ( $a, $b ) {
         say "the first stuff: $a";
         say "the other stuff: $b";
     }
