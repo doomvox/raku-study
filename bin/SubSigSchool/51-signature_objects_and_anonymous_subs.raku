@@ -30,19 +30,22 @@ say "---";
 # the first stuff: dust
 # the other stuff: bunnies
 
-    say $stuff.signature;
-
+    say $stuff.signature;  # ($a, $b)
+  
 }
 
 say "---";
 
-# { 
-#     my $stuff = sub ( $a, $b ) {
-#         say "the first stuff: $a";
-#         say "the other stuff: $b";
-#     }
-#     $stuff.("dust", "bunnies");
-# # the first stuff: dust
-# # the other stuff: bunnies
+{ 
+    my $sig = :($a, $b);
+    my $stuff = sub {
+        say "the first stuff: $a";
+        say "the other stuff: $b";
+    }
+    $stuff.signature = :($a, $b);
 
-# }
+    $stuff.("dust", "bunnies");
+# the first stuff: dust
+# the other stuff: bunnies
+
+}
