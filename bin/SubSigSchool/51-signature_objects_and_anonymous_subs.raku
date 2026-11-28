@@ -31,8 +31,11 @@ say "---";
 # the other stuff: bunnies
 
     say $stuff.signature;  # ($a, $b)
+
+    say $stuff.^methods;
   
 }
+
 
 say "---";
 
@@ -46,6 +49,11 @@ say "---";
 
     $stuff.("able", "baker");
 
+# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
+# Variable '$a' is not declared.  Perhaps you forgot a 'sub' if this was
+# intended to be part of a signature?
+# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku:42
+# ------>         say "the first stuff: ⏏$a";
 
 
 }
