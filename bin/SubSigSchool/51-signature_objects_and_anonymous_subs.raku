@@ -3,7 +3,7 @@
 
 # ~/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
 
-# Guide to signature literals
+# "Signature literals"
 #  https://docs.raku.org/language/signatures
 
 use v6.d;
