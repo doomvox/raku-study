@@ -28,8 +28,9 @@ my $sig = :($a, $b);
 #     say "the other thing: $b";
 # }
 
-# stuff( "alpha", "omega" );
+# stuff( "alpha", "omega" );                  ### TODO thing/stuff name mismatch, WTF... got to redo every example, just-in-case.  Ugh.
 # # Variable '$a' is not declared.  Perhaps you forgot a 'sub' if this was
+
 
 # sub thing $sig {
 #     say "the first thing: $a";
@@ -100,3 +101,7 @@ say "---";
 # at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku:91
 
 
+
+my &c = sub { say "Look ma, no name!" }
+c;     # OUTPUT: «Look ma, no name!␤» 
+ 
