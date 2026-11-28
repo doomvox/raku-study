@@ -42,7 +42,7 @@ say "---";
         say "the first stuff: $a";
         say "the other stuff: $b";
     }
-    $stuff.signature = :($a, $b);
+    $stuff.signature = $sig
 
     $stuff.("dust", "bunnies");
 # the first stuff: dust
