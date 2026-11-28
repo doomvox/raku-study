@@ -32,7 +32,9 @@ say "---";
 
     say $stuff.signature;  # ($a, $b)
 
-    $stuff.^methods>>.name.grep({/<anon>/});
+    for $stuff.^methods>>.name ->$n {
+        say $n if not $n eq '<anon>';
+    };
   
 }
 
