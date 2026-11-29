@@ -37,8 +37,8 @@ say "---";
 # the other stuff: bunnies
 
     say "---";
-
     say $stuff.signature;  # ($a, $b)
+    say "---";
     $stuff does Introspector;
     say $stuff.menu;
 
