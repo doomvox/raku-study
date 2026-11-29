@@ -49,12 +49,12 @@ say "===";
 
 { 
     my $sig = :($a, $b);
+    $stuff.signature = $sig
+
     my $stuff = sub {
         say "the first stuff: $a";
         say "the other stuff: $b";
     }
-    $stuff.signature = $sig
-
     $stuff.("able", "baker");
 
 # ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
