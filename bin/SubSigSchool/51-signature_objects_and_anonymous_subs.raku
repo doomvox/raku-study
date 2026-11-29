@@ -25,7 +25,7 @@ use Object::Examine;
 # the first stuff: Huginn
 # the other stuff: Muninn
 
-say "---";
+say "===";
 
 { 
     my $stuff = sub ( $a, $b ) {
@@ -45,7 +45,7 @@ say "---";
 }
 
 
-say "---";
+say "===";
 
 # { 
 #     my $sig = :($a, $b);
