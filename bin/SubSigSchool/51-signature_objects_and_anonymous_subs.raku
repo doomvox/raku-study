@@ -47,20 +47,19 @@ say "===";
 
 say "===";
 
-# { 
-#     my $sig = :($a, $b);
-#     my $stuff = sub {
-#         say "the first stuff: $a";
-#         say "the other stuff: $b";
-#     }
-#     $stuff.signature = $sig
-#     $stuff.("able", "baker");
+{ 
+    my $sig = :($a, $b);
+    my $stuff = sub {
+        say "the first stuff: $a";
+        say "the other stuff: $b";
+    }
+    $stuff.signature = $sig
+    $stuff.("able", "baker");
 
-# # ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
-# # Variable '$a' is not declared.  Perhaps you forgot a 'sub' if this was
-# # intended to be part of a signature?
-# # at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku:42
-# # ------>         say "the first stuff: ⏏$a";
+# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
+# Variable '$a' is not declared.  Perhaps you forgot a 'sub' if this was
+# intended to be part of a signature?
+# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku:42
+# ------>         say "the first stuff: ⏏$a";
 
-
-# }
+}
