@@ -9,6 +9,12 @@
 use v6.d;
 # use v6.e.PREVIEW;
 
+#    use Object::Examine;
+#    $some_random_object does Introspector;
+#    say $some_random_object.menu;
+
+use Object::Examine;
+
 {
     sub stuff ( $a, $b ) {
         say "the first stuff: $a";
@@ -36,6 +42,80 @@ say "---";
         say $n if not $n eq '<anon>';
     };
   
+# candidates
+# cando
+# multi
+# soft
+# is-wrapped
+# wrap
+# unwrap
+# package
+# leave
+# iterator
+# IS-SETTING-ONLY-U
+# IS-SETTING-ONLY-D
+# prec
+# op_props
+# precedence
+# associative
+# thunky
+# iffy
+# reducer
+# equiv
+# tighter
+# looser
+# assoc
+# set_op_props
+# apply-operator-trait
+# gist
+# raku
+# BUILDALL
+# BUILDALL
+# of
+# returns
+# unshift-phaser
+# push-phaser
+# add_phaser
+# callable_for_phaser
+# fire_if_phasers
+# fire_phasers
+# has-phasers
+# has-loop-phasers
+# has-phaser
+# phasers
+# WHY
+# set_why
+# raku
+# POSITIONS
+# BUILDALL
+# BUILDALL
+# is-implementation-detail
+# precedence
+# associative
+# thunky
+# iffy
+# reducer
+# bytecode-size
+# POSITIONS
+# arity
+# count
+# signature
+# cando
+# prec
+# outer
+# static_id
+# file
+# line
+# assuming
+# of
+# returns
+# Capture
+# ACCEPTS
+# Str
+# new
+# BUILDALL
+# BUILDALL
+
 }
 
 
