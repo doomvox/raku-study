@@ -36,8 +36,9 @@ say "---";
 # the first stuff: dust
 # the other stuff: bunnies
 
-    say $stuff.signature;  # ($a, $b)
+    say "---";
 
+    say $stuff.signature;  # ($a, $b)
     $stuff does Introspector;
     say $stuff.menu;
 
