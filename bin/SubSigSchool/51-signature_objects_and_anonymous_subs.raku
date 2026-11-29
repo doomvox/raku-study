@@ -50,7 +50,6 @@ say "===";
 { 
     my $sig = :($a, $b);
     $stuff.signature = $sig
-
     my $stuff = sub {
         say "the first stuff: $a";
         say "the other stuff: $b";
