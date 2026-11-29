@@ -27,7 +27,7 @@ use Object::Examine;
 
 say "===";
 
-{     ## The .signature method can extract a signature:
+{   ## The .signature method can extract a signature:
     my $stuff = sub ( $a, $b ) {
         say "the first stuff: $a";
         say "the other stuff: $b";
