@@ -49,6 +49,20 @@ say "===";
 
 { 
     my $sig = :($a, $b);
+    my &stuff = sub {
+        say "the first stuff: $a";
+        say "the other stuff: $b";
+    }
+    stuff.signature = $sig
+    $stuff.("able", "baker");
+
+}
+
+
+say "===";
+
+{ 
+    my $sig = :($a, $b);
     my $stuff = sub {
         say "the first stuff: $a";
         say "the other stuff: $b";
