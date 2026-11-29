@@ -38,6 +38,10 @@ say "---";
 
     say $stuff.signature;  # ($a, $b)
 
+    $stuff does Introspector;
+    say $stuff.menu;
+
+
     for $stuff.^methods>>.name ->$n {
         say $n if not $n eq '<anon>';
     };
