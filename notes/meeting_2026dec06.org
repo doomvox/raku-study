@@ -65,8 +65,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
             say 1 * 2! * 3 / 4! * 5! * 67 + 8 + 9
             #+END_SRC
 
-
-
 ******* Other comparisons
 ******** Mutsu vs Rakudo vs Rakupp
 ******* Plotting the Day 4 forest Advent challenge
