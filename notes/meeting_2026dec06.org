@@ -80,7 +80,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** Rob: interested in variant forms or Raku
 ********* Anton mentions raptor
-*********"Raptor is a high-performance procedural execution platform
+******** https://xyzzyapps.github.io/raptor/
+          "Raptor is a high-performance procedural execution platform
           and dynamic language (Perl 5 subset of Raku without OO
           overhead). Variables use standard sigils ($, @, %)."
 
