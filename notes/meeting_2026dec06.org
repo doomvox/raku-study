@@ -39,6 +39,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ******** presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
 ********* consider that open source programming looks different went you know they're going to steal your code
 ******** sometimes called the "coprophagic AI" problem: slop trained by slop
+******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
 *** 
 
