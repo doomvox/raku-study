@@ -38,7 +38,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ******* the current state of LLMs rely on being trained up in a world that hasn't used them
 ******** presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
 ********* consider that open source programming looks different went you know they're going to steal your code
-
+******** sometimes called the "coprophagic AI" problem
 
 *** 
 
