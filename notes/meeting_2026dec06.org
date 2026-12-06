@@ -52,7 +52,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ****** Rakudo and Mutsu are too slow for that.
 
 ***** Example of code too slow in Raku that's tractable with RakuPP
-
       #+BEGIN_SRC raku
             sub postfix:<!>(UInt:D $n) { [*] 1..$n }
 
