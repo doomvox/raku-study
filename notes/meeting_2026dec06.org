@@ -50,17 +50,31 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** Brute force search for arithmetic expressions that give 2027
 ************ With Rakupp. 
 ****** Rakudo and Mutsu are too slow for that.
-********* Other comparisons
-********** Mutsu vs Rakudo vs Rakupp
-********* Plotting the Day 4 forest Advent challenge
-********** https://ruivieira.dev/blog/2026-12-04.html 
-********* Making a docs.raku.org AI-skill and search engine
+
+***** Example of code too slow in Raku that's tractable with RakuPP
+
+      #+BEGIN_SRC raku
+            sub postfix:<!>(UInt:D $n) { [*] 1..$n }
+
+            say 1 * 2! * 3 / 4! * 5! * 67 + 8 + 9
+            #+END_SRC
+
+
+
+******* Other comparisons
+******** Mutsu vs Rakudo vs Rakupp
+******* Plotting the Day 4 forest Advent challenge
+******** https://ruivieira.dev/blog/2026-12-04.html 
+******* Making a docs.raku.org AI-skill and search engine
 **** Deterministic: LSA and Nearest Neighbors
 ********** LLMs: embeddings and RAG augmentation
 ********** Combining the two: Too-K, Page Rank, or HITS.
 
 * dealing with container surprise
 *** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
+
+
+
 
 
 ** old topics retrieved from the mouth of hell
