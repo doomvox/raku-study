@@ -78,7 +78,11 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
 
 
-
+** Rob: interested in variant forms or Raku
+********* Anton mentions raptor
+*********"Raptor is a high-performance procedural execution platform
+          and dynamic language (Perl 5 subset of Raku without OO
+          overhead). Variables use standard sigils ($, @, %)."
 
 
 ** old topics retrieved from the mouth of hell
