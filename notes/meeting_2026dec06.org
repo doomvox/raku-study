@@ -23,7 +23,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** they can't pay back the investment before it all crashes
 ***** remember: the chips are ephemeral-- they degrade and burn out
 ****** they use 5 years as a depreciation schedule
-****** as I understand it, that's a lie a long with everything else.  Figure 2-3 years
+****** as I understand it, that's a lie along with everything else.  Figure 2-3 years
 
 **** the large data centers remain evil. 
 ***** they're burning dirty energy
@@ -46,7 +46,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ********* planning on a world where it is the new standard is nutty.  
 ********** whatever happens, I guarantee it won't be that
 
-******** To quote Audrey Hepburn in "Love in the Afternoon": More Later
+******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
 *** Anton Antonov
 *** Are you wasting your time not using Raku AI-agent skills?
