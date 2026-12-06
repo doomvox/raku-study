@@ -60,7 +60,9 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ********** Combining the two: Too-K, Page Rank, or HITS.
 
 
-https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
+* dealing with container surprise
+*** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
+
 
 ** old topics retrieved from the mouth of hell
 *** mail server setup war stories
