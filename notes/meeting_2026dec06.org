@@ -38,11 +38,14 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ******* the current state of LLMs rely on being trained up in a world that hasn't used them
 ******** presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
 ********* consider that open source programming looks different went you know they're going to steal your code
-******** sometimes called the "coprophagic AI" problem: slop trained by slop
+********** LLMs are in effect weaponized "fair use quotation"-- dependent on a certain legal regime
+*********** the big Mag7 can buy a favorable regime if they need to-- at present.  That can change.
+
+******* sometimes called the "coprophagic AI" problem: slop trained by slop
 ******** Thinking about this as The Future is just crazy: it's all up in the air.  
 ********* planning on a world where it is the new standard is nutty.  
 ********** whatever happens, I guarantee it won't be that
-******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
+******** To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
 *** Anton Antonov
 *** Are you wasting your time not using Raku AI-agent skills?
