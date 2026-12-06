@@ -17,6 +17,19 @@
 https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** topics
+*** quick (?) summary of an ai-hater's position
+**** the tools are looking better, but they can't survive in the present form
+***** they're loss leaders for business that don't exist 
+***** they can't pay back the investment before it all crashes
+***** remember: the chips are ephemeral-- they degrade and burn out
+
+
+**** the large data centers are 
+
+
+
+
+*** 
 
 My topics for today:
 Are you wasting your time not using Raku AI-agent skills?
@@ -29,7 +42,6 @@ Mutsu vs Rakudo vs Rakupp
 
 
 https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
-
 
 ** old topics retrieved from the mouth of hell
 *** mail server setup war stories
