@@ -18,6 +18,17 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** topics
 
+My topics for today:
+Are you wasting your time not using Raku AI-agent skills?
+[Day 4 – Raku AI-agent Skills](https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/)
+Brute force search for arithmetic expressions that give 2027
+With Rakupp. 
+Rakudo and Mutsu are too slow for that.
+Other comparisons
+Mutsu vs Rakudo vs Rakupp
+
+
+
 
 ** old topics retrieved from the mouth of hell
 *** mail server setup war stories
