@@ -548,7 +548,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 
 *** next meetings
 
-**** December 6, 2026
 **** December 20, 2026
 
 *** more info is always here
