@@ -542,7 +542,7 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 ** announcements 
 
 *** fosdem
-
+**** https://fosdem.org/2027/
 
 *** https://raku.foundation/
 **** USA can now donate too!
