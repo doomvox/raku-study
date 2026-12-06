@@ -1,4 +1,5 @@
 #+STARTUP: hidestars
+   #+STARTUP: indent
 * meeting notes November 22, 2026
 ** the raku study group
 **** usual links
