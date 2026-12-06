@@ -45,15 +45,19 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
 *** Anton Antonov
-
-My topics for today:
-Are you wasting your time not using Raku AI-agent skills?
-[Day 4 – Raku AI-agent Skills](https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/)
-Brute force search for arithmetic expressions that give 2027
-With Rakupp. 
-Rakudo and Mutsu are too slow for that.
-Other comparisons
-Mutsu vs Rakudo vs Rakupp
+*** Are you wasting your time not using Raku AI-agent skills?
+***** [Day 4 – Raku AI-agent Skills](https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/)
+***** Brute force search for arithmetic expressions that give 2027
+************ With Rakupp. 
+****** Rakudo and Mutsu are too slow for that.
+********* Other comparisons
+********** Mutsu vs Rakudo vs Rakupp
+********* Plotting the Day 4 forest Advent challenge
+********** https://ruivieira.dev/blog/2026-12-04.html 
+********* Making a docs.raku.org AI-skill and search engine
+**** Deterministic: LSA and Nearest Neighbors
+********** LLMs: embeddings and RAG augmentation
+********** Combining the two: Too-K, Page Rank, or HITS.
 
 
 https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
