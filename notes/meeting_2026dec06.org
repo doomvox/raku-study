@@ -17,6 +17,9 @@
 https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** topics
+
+
+** old topics retrieved from the mouth of hell
 *** mail server setup war stories
 *** debian time setup hints
 will tell you if systemd is keeping the time correct:
