@@ -28,27 +28,26 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** the large data centers remain evil. 
 ***** they're burning dirty energy
 ***** the stories about fixing that are just stories
+********* no one wants these data centers-- they have to keep hunting for venues to build them 
+******* the public at large hates this stuff even worse than I do
+************ the public relations on this is crazy: 
+************* "we're going to put everyone out of work and destroy humanity"
+************* we're getting to the pitchforks and torches level
 
-**** the public at large hates this stuff even worse than I do
-***** no one wants these data centers-- they have to keep hunting for venues to build them 
-********* the public relations on this is crazy: 
-********** "we're going to put everyone out of work and destroy humanity"
-********* we're getting to the pitchforks and torches level
+********* the current state of LLMs rely on being trained up in a world that hasn't used them
+********** presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
+*********** consider that open source programming feels different when you know the LLMs are going to grab your code
+************ The FSF looks like they're going to ban AI contributions because they can't guarantee the source is GPL 
+************* hypothetical: what if you could show that some "generated" code is based on GPL source code?
+************ LLMs are in effect weaponized "fair use quotation"-- dependent on a certain legal regime
+************* the big Mag7 can buy a favorable regime if they need to-- at present.  That can change.
 
-******* the current state of LLMs rely on being trained up in a world that hasn't used them
-******** presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
-********* consider that open source programming feels different when you know the LLMs are going to grab your code
-********** The FSF looks like they're going to ban AI contributions because they can't guarantee the source is GPL 
-*********** hypothetical: what if you could show that some "generated" code is based on GPL source code?
-********** LLMs are in effect weaponized "fair use quotation"-- dependent on a certain legal regime
-*********** the big Mag7 can buy a favorable regime if they need to-- at present.  That can change.
+********** sometimes called the "coprophagic AI" problem: slop trained by slop
+*********** Thinking about this as The Future is just crazy: it's all up in the air.  
+************ planning on a world where it is the new standard is nutty.  
+************* whatever happens, I guarantee it won't be that
 
-******** sometimes called the "coprophagic AI" problem: slop trained by slop
-********* Thinking about this as The Future is just crazy: it's all up in the air.  
-********** planning on a world where it is the new standard is nutty.  
-*********** whatever happens, I guarantee it won't be that
-
-******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
+********** To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
 *** Anton Antonov
 *** Are you wasting your time not using Raku AI-agent skills?
