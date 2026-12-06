@@ -44,7 +44,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ********** whatever happens, I guarantee it won't be that
 ******* To quote Audrey Hepburn in "Love in the Afternoon": More Later
 
-*** 
+*** Anton Antonov
 
 My topics for today:
 Are you wasting your time not using Raku AI-agent skills?
