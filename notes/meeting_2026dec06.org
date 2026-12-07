@@ -635,7 +635,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 ***** Bruce Gray:
 ****** 'If you are going to give a FOSDEM talk, pick 'Perl and Raku' as the 'Track' and submit the proposal here'
 
-
 *** https://raku.foundation/
 **** USA can now donate too!
 *** https://yapcjapan.org/2026tokyo/
