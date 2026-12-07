@@ -15,3 +15,7 @@ my @letters = "a".."z";
 # (d d)
 # (d d)
 # ((e f g) (b c d))
+
+
+say "===";
+   say @letters[ @slices[0,1]<> ]; # (d d)
