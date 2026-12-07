@@ -23,5 +23,7 @@ say @slices;                    # [(1 2 3) (4 5 6)]
 say @slices[0,1]<>;
 say @letters[ @slices[0,1]<> ]; # (d d)
 
+say "---";
+
 say @letters[ @slices[0;1]<> ]; # c
 say @letters[ @slices[0..1]<> ]; # (d d)
