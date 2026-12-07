@@ -33,8 +33,12 @@ say @letters[ @slices[0..1]<> ]; # (d d)
 
 say "---";
 
-# Anton's
+# Anton
 say @letters[ | @slices[0] ];  # (b c d)
 say @letters[ | @slices[1] ];  # (e f g)
 
+# Anton
 
+@letters[ @slices[0].Seq ]
+@letters[ @slices.flat(:hammer) ]
+@letters[ @slices[1,0].flat(:hammer) ]
