@@ -610,7 +610,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 
 
 ** announcements 
-
 *** FOSDEM, Belgium, 30 & 31 January 2027
 **** https://fosdem.org/2027
 
