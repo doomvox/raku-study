@@ -41,4 +41,4 @@ say @letters[ | @slices[1] ];  # (e f g)
 
 say @letters[ @slices[0].Seq ];                # (b c d)
 say @letters[ @slices.flat(:hammer) ];         # (b c d e f g)
-say @letters[ @slices[1,0].flat(:hammer) ];
+say @letters[ @slices[1,0].flat(:hammer) ];    # (e f g b c d)
