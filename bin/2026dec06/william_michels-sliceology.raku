@@ -73,3 +73,6 @@ say "==="
 # ((a b c) (e f g))
 # ((4 5 6) (0 1 2))
 # ((e f g) (a b c))
+
+
+## All are agreed this should be easier to deal with...
