@@ -1,0 +1,18 @@
+#!/usr/bin/env raku
+
+~ % raku -e '
+my @slices = (1,2,3), (4,5,6);
+my @letters = "a".."z";
+
+   say @letters[ @slices[0]<> ]; # (b c d)
+   say @letters[ @slices[0,1]<> ]; # (d d)
+   say @letters[ @slices[0,1]<> ]; # (d d)
+   say @letters[ @slices[1,0]<> ]; # (d d)
+   say @letters[ @slices[1]<>, @slices[0]<> ]; # ((e f g) (b c d)
+;'
+
+(b c d)
+(d d)
+(d d)
+(d d)
+((e f g) (b c d))
