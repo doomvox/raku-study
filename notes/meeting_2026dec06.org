@@ -611,8 +611,9 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 
 ** announcements 
 
-*** fosdem
-**** https://fosdem.org/2027/
+*** FOSDEM, Belgium, 30 & 31 January 2027
+**** https://fosdem.org/2027
+
 **** https://pretalx.fosdem.org/fosdem-2027/cfp
 ***** Bruce Gray:
 ****** 'If you are going to give a FOSDEM talk, pick 'Perl and Raku' as the 'Track' and submit the proposal here'
