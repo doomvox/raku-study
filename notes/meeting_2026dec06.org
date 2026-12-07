@@ -170,11 +170,6 @@ Based on: https://news.ycombinator.com/item?id=5036681150366811 Codemap – one-
 
 https://cdn.jwz.org/images/2024/comments/1dd6a28f022908d-1.png
 
-*** FOSDEM talks 
-**** Bruce Gray: If you are going to give a FOSDEM talk, pick "Perl and Raku" as the "Track" and submit the proposal here: 
-****** https://pretalx.fosdem.org/fosdem-2027/cfp
-****** https://fosdem.org/2027/
-
 
 *** commenting on dave's logging problem
 **** https://metacpan.org/pod/Log::Log4perl
@@ -626,17 +621,17 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 
 
 ** announcements 
-*** FOSDEM, Belgium, 30 & 31 January 2027
-**** https://fosdem.org/2027
 
-**** https://pretalx.fosdem.org/fosdem-2027/cfp
-***** Bruce Gray:
-****** 'If you are going to give a FOSDEM talk, pick 'Perl and Raku' as the 'Track' and submit the proposal here'
+**** FOSDEM, Belgium, 30 & 31 January 2027
+***** Bruce Gray: If you are going to give a FOSDEM talk, pick "Perl and Raku" as the "Track" and submit the proposal here: 
+******* https://pretalx.fosdem.org/fosdem-2027/cfp
+******* https://fosdem.org/2027/
 
-*** https://raku.foundation/
-**** USA can now donate too!
-*** https://yapcjapan.org/2026tokyo/
-**** Larry Wall to speak!
+
+
+
+** https://raku.foundation/
+*** USA can now donate too!
 
 *** next meetings
 **** December 20, 2026
