@@ -642,7 +642,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 **** Larry Wall to speak!
 
 *** next meetings
-
 **** December 20, 2026
 **** January 3, 2026
 **** January 17, 2026
