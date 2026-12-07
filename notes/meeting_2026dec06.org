@@ -80,7 +80,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
 
   * containers
-**** determining whether a container is present:
+********** determining whether a container is present:
 *********** https://docs.raku.org/syntax/VAR
 
             #+BEGIN_SRC txt 
@@ -94,13 +94,12 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
                say (1, 2, 3).VAR ~~ Scalar;  # OUTPUT: «False␤»
                say $(1, 2, 3).VAR ~~ Scalar; # OUTPUT: «True␤»
             #+END_SRC
-
-
-https://docs.raku.org/language/containers#Flattening,_items_and_containers
+********** dealing with containers
+*********** https://docs.raku.org/language/containers#Flattening,_items_and_containers
 
 ** Rob: interested in variant forms or Raku
 ********* Anton mentions raptor
-******** https://xyzzyapps.github.io/raptor/
+********* https://xyzzyapps.github.io/raptor/
           "Raptor is a high-performance procedural execution platform
           and dynamic language (Perl 5 subset of Raku without OO
           overhead). Variables use standard sigils ($, @, %)."
