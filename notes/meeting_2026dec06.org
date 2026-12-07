@@ -650,5 +650,3 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 
 *** more info is always here
 **** https://github.com/doomvox/raku-study/blob/main/README.md
-
-
