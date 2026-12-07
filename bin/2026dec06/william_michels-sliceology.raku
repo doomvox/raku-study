@@ -34,7 +34,7 @@ say @letters[ @slices[0..1]<> ]; # (d d)
 say "---";
 
 # Anton's
-say @letters[ |@slices[0] ];
-say @letters[ |@slices[1] ];
+say @letters[ |@slices[0] ];  # (b c d)
+say @letters[ |@slices[1] ];  # (e f g)
 
 
