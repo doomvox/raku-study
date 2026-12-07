@@ -87,10 +87,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
             Returns the underlying Scalar object, if there is one.
 
             The presence of a Scalar object indicates that the object is "itemized".
-             Raku highlighting
             #+END_SRC
             #+BEGIN_SRC raku
-
                .say for (1, 2, 3);           # OUTPUT: «1␤2␤3␤», not itemized
                .say for $(1, 2, 3);          # OUTPUT: «(1 2 3)␤», itemized
                say (1, 2, 3).VAR ~~ Scalar;  # OUTPUT: «False␤»
