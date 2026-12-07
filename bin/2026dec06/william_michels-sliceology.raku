@@ -10,8 +10,8 @@ my @letters = "a".."z";
    say @letters[ @slices[1]<>, @slices[0]<> ]; # ((e f g) (b c d)
 ;
 
-(b c d)
-(d d)
-(d d)
-(d d)
-((e f g) (b c d))
+# (b c d)
+# (d d)
+# (d d)
+# (d d)
+# ((e f g) (b c d))
