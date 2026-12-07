@@ -64,7 +64,7 @@ say "==="
  my @a = "a".."z";
  my $indices1 = (^3,4..6); say @a[$indices1<>];
  my List $indices2 = ((0,1,2),(4,5,6)); say @a[$indices2<>];
- my @indices3 is List= ((0,1,2),(4,5,6)); say @indices3[0,1]; say @a[@indices3[0,1]<>];
+ my @indices3 is List = ((0,1,2),(4,5,6)); say @indices3[0,1]; say @a[@indices3[0,1]<>];
  my @indices4 is List = ((0,1,2),(4,5,6)); say @indices4[1,0]; say @a[@indices4[1,0]<>];
 
 # ((a b c) (e f g))
