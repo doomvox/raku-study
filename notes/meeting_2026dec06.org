@@ -79,7 +79,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 * dealing with container surprise
 *** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
 
- See primary documentation in context for VAR.
+https://docs.raku.org/syntax/VAR
 
 Returns the underlying Scalar object, if there is one.
 
