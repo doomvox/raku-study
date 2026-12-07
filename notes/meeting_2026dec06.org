@@ -81,6 +81,9 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 https://docs.raku.org/syntax/VAR
 
+
+
+
 Returns the underlying Scalar object, if there is one.
 
 The presence of a Scalar object indicates that the object is "itemized".
@@ -92,7 +95,7 @@ say (1, 2, 3).VAR ~~ Scalar;  # OUTPUT: «False␤»
 say $(1, 2, 3).VAR ~~ Scalar; # OUTPUT: «True␤»
 
 
-
+https://docs.raku.org/language/containers#Flattening,_items_and_containers
 
 
 ** Rob: interested in variant forms or Raku
