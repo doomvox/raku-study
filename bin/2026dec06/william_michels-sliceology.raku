@@ -30,3 +30,10 @@ say "---";
 
 say @letters[ @slices[0;1]<> ]; # c
 say @letters[ @slices[0..1]<> ]; # (d d)
+
+say "---";
+
+say @letters[ |@slices[0] ];
+say @letters[ |@slices[1] ];
+
+
