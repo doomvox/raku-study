@@ -16,7 +16,6 @@ my @letters = "a".."z";
 # (d d)
 # ((e f g) (b c d))
 
-
 say "===";
 say @slices;                    # [(1 2 3) (4 5 6)]
 say "---";
