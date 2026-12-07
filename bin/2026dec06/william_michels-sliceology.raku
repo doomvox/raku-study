@@ -19,4 +19,4 @@ my @letters = "a".."z";
 
 say "===";
 say @letters[ @slices[0,1]<> ]; # (d d)
-say @letters[ @slices[0-1]<> ]; # (d d)
+say @letters[ @slices[0:1]<> ]; # (d d)
