@@ -80,7 +80,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *** https://www.nntp.perl.org/group/perl.perl6.users/2026/12/msg11778.html
 
 https://docs.raku.org/syntax/VAR
-
 Returns the underlying Scalar object, if there is one.
 
 The presence of a Scalar object indicates that the object is "itemized".
