@@ -53,7 +53,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *********** The FSF looks like they're going to ban AI contributions because they can't guarantee the source is GPL 
 ************ hypothetical: what if you could show that some "generated" code is based on GPL source code?
 *********** LLMs are in effect weaponized "fair use quotation": dependent on a certain legal regime
-************ the big Mag7 can buy a favorable regime if they need to-- at present.  That can change.
+************ the Mag7 can buy a favorable regime if they need to-- at present.  That can change.
 ********* sometimes called the "coprophagic AI" problem: slop trained by slop
 ********** Thinking about this as The Future is just crazy: it's all up in the air.  
 *********** planning on a world where it is the new normal is nutty.  
