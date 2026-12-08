@@ -29,14 +29,18 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** the tools are looking better, but they can't survive in the present form
 ***** they're loss leaders for business that doesn't exist 
 ***** they can't pay back the investment before it all crashes
+
+******** Ed Zitron "The Rot Bomb Bubble"
+*********  https://www.wheresyoured.at/the-rot-bomb-bubble/
+
+
+
 ***** remember: the chips are ephemeral-- they degrade and burn out
 ****** I've seen estimates of around 2 years
 ****** the 5 year depreciation schedule seems "optimistic"
 ************ Rob argues:
 *************  I may misunderstand the legal/tax issues concerning "depreciation"
 ********  There may be some future tech that *does* backfill a foundation under the investment.
-****** Ed Zitron "The Rot Bomb Bubble"
-*******  https://www.wheresyoured.at/the-rot-bomb-bubble/
 *********** bubbleologists talk about a "productive residue"
 ************ e.g. the fiber optic build-out didn't make money, but did leave behind the fiber
 ************ the AI data center craze is not going to leave behind usable data centers
