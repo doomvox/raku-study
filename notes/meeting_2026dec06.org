@@ -49,7 +49,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ******** the current state of LLMs rely on being trained up in a world that hasn't used them
 ********* presuming they *do* become The New Standard Way, then people stop creating human crafted material to imitate
-********** consider that open source programming feels different when you know the LLMs are going to grab your code
+********** consider: open source feels different when you know the LLMs are going to grab your code
 *********** The FSF looks like they're going to ban AI contributions because they can't guarantee the source is GPL 
 ************ hypothetical: what if you could show that some "generated" code is based on GPL source code?
 *********** LLMs are in effect weaponized "fair use quotation": dependent on a certain legal regime
