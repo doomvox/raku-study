@@ -28,16 +28,17 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** they can't pay back the investment before it all crashes
 ****** See: Ed Zitron "The Rot Bomb Bubble"
 *******  https://www.wheresyoured.at/the-rot-bomb-bubble/
-
 ***** remember: the chips are ephemeral-- they degrade and burn out
 ****** I've seen estimates of around 2 years
 ****** the 5 year depreciation schedule seems "optimistic"
-************ Rob argues:
-*************  I may misunderstand the legal/tax issues concerning "depreciation"
-********  There may be some future tech that *does* backfill a foundation under the investment.
-*********** bubbleologists talk about a "productive residue"
-************ e.g. the fiber optic build-out didn't make money, but did leave behind the fiber
-************ the AI data center craze is not going to leave behind usable data centers
+******* Rob argues:
+******** I may misunderstand the legal/tax issues concerning "depreciation"
+******** There may be some future tech that *does* backfill a foundation under the investment.
+******** Maybe: Rob is presuming things are "normal".  
+********* This is just another bubble, the GPU chips are just like other chips, etc.
+****** bubbleologists talk about a "productive residue"
+******* e.g. the fiber optic build-out didn't make money, but did leave behind the fiber
+******* the AI data center craze is not going to leave behind usable data centers
 
 **** the large data centers remain evil. 
 ***** they're burning dirty energy
