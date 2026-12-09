@@ -640,6 +640,7 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 **** I can adjust indent
 **** I don't need to re-run font-lock
 **** I may not need to shove it in the after save hook
+**** Cool.
 
 ** announcements 
 
