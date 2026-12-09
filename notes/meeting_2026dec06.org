@@ -633,15 +633,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 *** https://obsidianrook.com/doomfiles/THE_VOICE_OF_DOOM.html
 
 
-** test area
-*** appears that commenting out leading stars was 
-*** all I needed to do
-*** things is normal again
-**** I can adjust indent
-**** I don't need to re-run font-lock
-**** I may not need to shove it in the after save hook
-**** Cool.
-
 ** announcements 
 
 **** FOSDEM, Belgium, 30 & 31 January 2027
