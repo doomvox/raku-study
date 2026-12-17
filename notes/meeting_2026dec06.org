@@ -17,6 +17,7 @@
 https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** topics for next time
+
 *** https://yapcjapan.org/2026tokyo/
 **** Is the Larry Wall talk available?
 
