@@ -5,8 +5,6 @@ A place to share some code and meeting notes for the SF Perl Raku Study Group.
 
 Upcoming meetings:
 
-* Sunday December 6, 2026
-   https://us02web.zoom.us/j/86943310608?pwd=03ItibbcLL5L08FXeeaM1kLvxwKKpL.1
 
 * Sunday December 20, 2026
    https://us02web.zoom.us/j/83078870729?pwd=nKMgRdHPkwvbHYDa6Ka1SsePYmGyrI.1
