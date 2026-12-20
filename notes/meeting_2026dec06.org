@@ -18,9 +18,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 ** topics for next time
 
-*** advent of code
-**** today's, Anton wants to discuss
-
 *** everybody codes
 **** https://everybody.codes/
 
