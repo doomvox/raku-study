@@ -1,2 +1,2 @@
-#!/usr/bin/env raku
+#!/usr/bin/env rakus
 
