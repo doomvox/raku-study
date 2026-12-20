@@ -43,7 +43,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 
 *** Rob: raku issue, gist showing comments
-
+**** 
 
 *** revisiting an old topic
 **** Marton on junction weirdness
