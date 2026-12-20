@@ -10,4 +10,5 @@ say $c3.raku;
 # -> $input { #`(Block|94168487310944) ... }
 
 say "arity: ";
-say $c3.arity;
+say $c3.arity;  # 1
+
