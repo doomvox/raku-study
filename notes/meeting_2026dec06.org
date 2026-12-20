@@ -42,8 +42,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** https://en.wikipedia.org/wiki/Ajanta_Caves#/media/File:Ajanta_Caves_71.jpg
 
 
-*** Rob: raku issue, gist showing comments
-**** 
+*** Rob: raku issue, in-line comments, trailing comments have issues 
+**** after regex, rule or token
 
 *** revisiting an old topic
 **** Marton on junction weirdness
