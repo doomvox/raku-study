@@ -1,25 +1,26 @@
-* meeting notes December 6, 2026
+* meeting notes December 20, 2026
 ** the raku study group
 **** usual links
 ***** these notes
-****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec06.org 
+****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec20.org 
 
 ***** code examples
-****** https://github.com/doomvox/raku-study/tree/main/bin/2026dec06
+****** https://github.com/doomvox/raku-study/tree/main/bin/2026dec20
 ****** https://github.com/doomvox/raku-study/tree/main/bin/GrammarSchool
 
 ***** last meeting notes
-****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026nov22.org
+****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec06.org
 
 ***** group discussions at github
 ****** https://github.com/doomvox/raku-study/discussions 
 
 https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
-** topics for next time
+** topics for the time which is now
 
-*** everybody codes
-**** https://everybody.codes/
+*** advent calendar, and related things
+**** everybody codes
+***** https://everybody.codes/
 
 *** Here are a few topics:
 **** Geocentric Orbits 
@@ -31,14 +32,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** Dynamic and dramatic improvements speed-wise
 ***** Goal — fully automated GitHub repository
 **** Functional parsers are faster than grammars with heavy regex (`:ratched`) use.
-
-*** https://yapcjapan.org/2026tokyo/
-**** Is the Larry Wall talk available?
-
-*** announcement quote
-**** https://en.wikipedia.org/wiki/Ajanta_Caves
-**** https://en.wikipedia.org/wiki/Ajanta_Caves#/media/File:Ajanta_Caves_71.jpg
-
 
 *** Rob: raku issue, in-line comments, trailing comments have issues 
 **** after regex, rule or token
@@ -74,7 +67,12 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 ***** to make things more confusing see the "did you know" section https://rakudoweekly.blog/2022/06/20/2022-25-we-will-raku/
 
 
+*** https://yapcjapan.org/2026tokyo/
+**** Is the Larry Wall talk available?
 
+*** announcement quote
+**** https://en.wikipedia.org/wiki/Ajanta_Caves
+**** https://en.wikipedia.org/wiki/Ajanta_Caves#/media/File:Ajanta_Caves_71.jpg
 
 ** topics
 *** quick summary of one ai-hater's position

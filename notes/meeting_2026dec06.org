@@ -1,26 +1,25 @@
-* meeting notes December 20, 2026
+* meeting notes December 6, 2026
 ** the raku study group
 **** usual links
 ***** these notes
-****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec20.org 
+****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec06.org 
 
 ***** code examples
-****** https://github.com/doomvox/raku-study/tree/main/bin/2026dec20
+****** https://github.com/doomvox/raku-study/tree/main/bin/2026dec06
 ****** https://github.com/doomvox/raku-study/tree/main/bin/GrammarSchool
 
 ***** last meeting notes
-****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026dec06.org
+****** https://github.com/doomvox/raku-study/blob/main/notes/meeting_2026nov22.org
 
 ***** group discussions at github
 ****** https://github.com/doomvox/raku-study/discussions 
 
 https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
-** topics for the time which is now
+** topics for next time
 
-*** advent calendar, and related things
-**** everybody codes
-***** https://everybody.codes/
+*** everybody codes
+**** https://everybody.codes/
 
 *** Here are a few topics:
 **** Geocentric Orbits 
