@@ -2,5 +2,6 @@
 
 
 
-my regex a { ' ' } # regex
+my regex a { ' ' }; # regex
 say a.gist;
+
