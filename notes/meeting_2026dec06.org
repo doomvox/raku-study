@@ -33,6 +33,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** Rakudo vs Raku++ vs Mutsu
 ***** Dynamic and dramatic improvements speed-wise
 ***** Goal — fully automated GitHub repository
+**** Functional parsers are faster than grammars with heavy regex (`:ratched`) use.
+
 
 *** https://yapcjapan.org/2026tokyo/
 **** Is the Larry Wall talk available?
