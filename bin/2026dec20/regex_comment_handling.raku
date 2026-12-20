@@ -2,7 +2,7 @@
 
 
 
-my regex a { ' ' }; 
+my regex a { ' ' }; # regex
 say a.gist;
 
 # Too few positionals passed; expected 1 argument but got 0
