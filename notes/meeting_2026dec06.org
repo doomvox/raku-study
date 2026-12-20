@@ -45,6 +45,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 *** Rob: raku issue, in-line comments, trailing comments have issues 
 **** after regex, rule or token
+**** reported issue:
+***** https://github.com/rakudo/rakudo/issues/ 
 
 *** revisiting an old topic
 **** Marton on junction weirdness
