@@ -21,12 +21,18 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *** advent of code
 **** today's, Anton wants to discuss
 
+*** everybody codes
+
 *** https://yapcjapan.org/2026tokyo/
 **** Is the Larry Wall talk available?
 
 *** announcement quote
 **** https://en.wikipedia.org/wiki/Ajanta_Caves
 **** https://en.wikipedia.org/wiki/Ajanta_Caves#/media/File:Ajanta_Caves_71.jpg
+
+
+*** Rob: raku issue, gist showing comments
+
 
 *** revisiting an old topic
 **** Marton on junction weirdness
