@@ -12,3 +12,5 @@ say $c3.raku;
 say "arity: ";
 say $c3.arity;  # 1
 
+
+say $c3.signature;  # 1
