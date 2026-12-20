@@ -42,6 +42,9 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** reported issue:
 ***** https://github.com/rakudo/rakudo/issues/ 
 
+*** Anton dumped this one on us:
+**** https://dumpclaude.com/
+
 *** revisiting an old topic
 **** Marton on junction weirdness
 ***** example where it's not clear if you've got "any and all" or "all and any"-- which gets priority?
