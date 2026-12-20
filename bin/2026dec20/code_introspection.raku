@@ -13,4 +13,5 @@ say "arity: ";
 say $c3.arity;  # 1
 
 
-say $c3.signature;  # 
+say $c3.signature;  # ($input)
+
