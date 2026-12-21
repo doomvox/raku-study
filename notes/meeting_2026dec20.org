@@ -53,7 +53,6 @@ sub { }
 False
 True
 
-
 *** An austin group (formerly Austin Perl Mongers)
 **** science oriented perl conferences twice a year
 **** publishing more material now: some things up on youtube
