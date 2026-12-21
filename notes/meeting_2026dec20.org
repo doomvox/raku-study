@@ -57,9 +57,8 @@ True
 *** austin group (formerly perl mongers)
 **** science oriented perl conferences twice a year
 **** upped their game to be more public: some things up on youtube
-
-
-
+**** included some Raku recently: a talk on testing Rocky linux distro
+***** all testing is driven completely by Raku (uses Sparrow)
 
 
 *** revisiting an old topic
