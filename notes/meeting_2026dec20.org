@@ -73,7 +73,6 @@ True
 ***** sub sig type of "Any" splits junction into values, "Mu" takes it as a junction
 ****** note: code blocks, pointy blocks, get "Mu" defaults, sub gets "Any" defaults
 ***** TODO Check for code examples: /home/doom/End/Cave/RakuStudy/Notes/MartonJunctions
-
 ***** negation of junctions does funny stuff
 ****** known problem, much discussed
 ***** Any and All used together, the All is "outside"
