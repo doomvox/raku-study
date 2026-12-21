@@ -54,6 +54,13 @@ False
 True
 
 
+*** austin group (formerly perl mongers)
+**** science oriented perl conferences twice a year
+**** upped their game to be more public: some things up on youtube
+
+
+
+
 
 *** revisiting an old topic
 **** Marton on junction weirdness
