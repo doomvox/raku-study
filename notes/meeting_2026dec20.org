@@ -40,7 +40,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 
 *** up to 4 implementations of raku
 **** The latest: https://opsbr.github.io/microraku/
-**** lizmat: maybe "use 6.e" can really mean that now?
+**** lizmat: maybe "use 6.e" can really mean a particular feature set
 **** https://raku-advent.blog/2026/12/18/day-18-6-e-then-what/
 
 
