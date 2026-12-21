@@ -54,7 +54,7 @@ False
 True
 
 
-*** austin group (formerly perl mongers)
+*** An austin group (formerly Austin Perl Mongers)
 **** science oriented perl conferences twice a year
 **** publishing more material now: some things up on youtube
 **** included some Raku recently: a talk on testing Rocky linux distro
