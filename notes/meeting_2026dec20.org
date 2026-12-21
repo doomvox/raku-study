@@ -725,9 +725,6 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 ******* https://pretalx.fosdem.org/fosdem-2027/cfp
 ******* https://fosdem.org/2027/
 
-
-
-
 ** https://raku.foundation/
 *** USA can now donate too!
 
