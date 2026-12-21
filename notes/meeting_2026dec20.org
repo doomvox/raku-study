@@ -46,7 +46,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** https://dumpclaude.com/
 
 *** wrapping pointy blocks, anon subs
-**** Bruce Gray:
+**** Bruce Gray: turn a pointy block into an anon sub
+
 raku -e 'my $c3 = -> $input { defined $input }; sub make_wrappable ( &f ) { return sub (|c) { return f(|c)};}; my $w3 = make_wrappable($c3); say $w3; say $w3(Any); say $w3(42);'
 sub { }
 False
