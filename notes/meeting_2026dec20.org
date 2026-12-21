@@ -21,6 +21,11 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 *** advent calendar, and related things
 **** everybody codes
 ***** https://everybody.codes/
+**** https://golfcoder.org/2026
+**** https://code.golf/
+**** https://codegolf.codidact.com/
+**** https://codegolf.stackexchange.com/
+**** https://codegolf.stackexchange.com/questions/222632/whats-my-tio-uniqueness
 
 *** Here are a few topics:
 **** Geocentric Orbits 
