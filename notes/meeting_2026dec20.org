@@ -61,7 +61,6 @@ True
 ***** all testing is driven completely by Raku (uses Sparrow)
 **** There's a talk about instructing Claude how to write reasonable perl code
 
-
 ***** Anton: Raku AI-agent skills: 
 ****** https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/
 
