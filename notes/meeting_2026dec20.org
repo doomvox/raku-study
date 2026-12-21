@@ -66,6 +66,9 @@ True
 ****** https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/
 
 
+
+
+
 *** revisiting an old topic
 **** Marton on junction weirdness
 ***** example where it's not clear if you've got "any and all" or "all and any"-- which gets priority?
