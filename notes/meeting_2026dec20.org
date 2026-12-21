@@ -58,6 +58,7 @@ True
 **** publishing more material now: some things up on youtube
 **** included some Raku recently: a talk on testing Rocky linux distro
 ***** all testing is driven completely by Raku (uses Sparrow)
+***** Anton mentions github actions cover the same space as Sparrow
 **** There's a talk about instructing Claude how to write reasonable perl code
 
 ***** Anton: Raku AI-agent skills: 
