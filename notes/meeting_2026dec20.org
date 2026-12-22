@@ -41,6 +41,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** After Anton dumped this one on us, spun it off another discussion of AI-ism.
 ****** https://dumpclaude.com/
 
+****** Randal Munroe vs the AI bots: https://xkcd.com/3338
+
 *** up to 4 implementations of raku
 **** The latest: https://opsbr.github.io/microraku/
 **** lizmat: maybe "use 6.e" can really mean a particular feature set
