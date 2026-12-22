@@ -27,5 +27,5 @@
     #   in block <unit> at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/2026dec20/regex_comment_handling.raku line 6
 
     say &a.raku;
-    # regex a { ' ' }
+    # regex a { ' ' } # regex
 }
