@@ -38,6 +38,9 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** Goal — fully automated GitHub repository
 **** Functional parsers are faster than grammars with heavy regex (`:ratched`) use.
 
+*** Anton dumped this one on us:
+**** https://dumpclaude.com/
+
 *** up to 4 implementations of raku
 **** The latest: https://opsbr.github.io/microraku/
 **** lizmat: maybe "use 6.e" can really mean a particular feature set
@@ -48,8 +51,6 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** reported issue:
 ***** https://github.com/rakudo/rakudo/issues/ 
 
-*** Anton dumped this one on us:
-**** https://dumpclaude.com/
 
 *** wrapping pointy blocks, anon subs
 **** Bruce Gray: turn a pointy block into an anon sub
