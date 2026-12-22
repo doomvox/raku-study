@@ -109,7 +109,8 @@ sub strange ($n) { $n !%% 2 && $n % 2 != 1 }
 **** https://en.wikipedia.org/wiki/Ajanta_Caves
 **** https://en.wikipedia.org/wiki/Ajanta_Caves#/media/File:Ajanta_Caves_71.jpg
 
-** topics
+
+** topics crawling with rancid scarabs
 *** quick summary of one ai-hater's position
 **** the tools are looking better, but they can't survive in the present form
 ***** they're loss leaders for business that doesn't exist 
