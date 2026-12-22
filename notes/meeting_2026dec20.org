@@ -38,8 +38,8 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 ***** Goal — fully automated GitHub repository
 **** Functional parsers are faster than grammars with heavy regex (`:ratched`) use.
 
-*** Anton dumped this one on us:
-**** https://dumpclaude.com/
+***** After Anton dumped this one on us, spun off another discussion of AI-ism.
+****** https://dumpclaude.com/
 
 *** up to 4 implementations of raku
 **** The latest: https://opsbr.github.io/microraku/
