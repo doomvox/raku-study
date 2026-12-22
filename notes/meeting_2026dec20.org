@@ -27,7 +27,7 @@ https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00684260068426
 **** https://codegolf.stackexchange.com/
 **** https://codegolf.stackexchange.com/questions/222632/whats-my-tio-uniqueness
 
-*** Here are a few topics:
+*** Anton Antonov
 **** Geocentric Orbits 
 **** https://raku-advent.blog/2026/12/20/day-20-the-venus-pentagram-pattern/
 **** DeClaude ! https://dumpclaude.com/ 
