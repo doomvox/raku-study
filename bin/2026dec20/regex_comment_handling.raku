@@ -2,6 +2,7 @@
 
 
 ## Hm?
+##  /home/doom/End/Cave/RakuStudy/Notes/rob-comments_in_gist_regex_rule_token-01.png
 
 my regex a { ' ' }; # regex
 say a.gist;
