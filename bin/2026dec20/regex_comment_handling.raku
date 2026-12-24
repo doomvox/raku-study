@@ -1,7 +1,7 @@
 #!/usr/bin/env raku
 
 
-
+``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
 ##  /home/doom/End/Cave/RakuStudy/Notes/rob-comments_in_gist_regex_rule_token-01.png
 
 ## A trailing semicolon after the regex definition changes the way following comments are handled
