@@ -1,3 +1,5 @@
 Monday December 28, 2026   8:12 AM
 
 Maybe a lightning talk: for a comparison of subsigs in perl5 and raku.
+
+I'm interested in mixed cases-- what happens if you try to use both @_ and sigs?
