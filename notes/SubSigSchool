@@ -7,3 +7,5 @@ I'm interested in mixed cases-- what happens if you try to use both @_ and sigs?
 Check cases like an options hash in last place.
 Can you do it with a @slurp in second to last place?  (Probably not in p5 or in raku)
 
+If the "signature" goes first (as I think it does) it can peel off ordered args from the front
+of the @_ and leave the remaining args for later access.  
