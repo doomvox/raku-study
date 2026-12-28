@@ -12,6 +12,6 @@ ordered args from the front of the @_ and leave the remaining args for
 later access.
 
 An alternate behavior (check Raku) would be to *disable* @_ passing if
-there's a sign in use.
+there's a signature in use.
 
 ===
