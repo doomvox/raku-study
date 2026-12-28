@@ -14,10 +14,7 @@
 
 =head1 DESCRIPTION
 
-B<00-signatures.pl> is a script which
-
-(( TODO  insert explanation
-   This is stub documentation created by template.el.  ))
+B<00-signatures.pl> is a script to explore the basics or perl subroutine signatures.
 
 =cut
 
