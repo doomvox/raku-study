@@ -4,7 +4,7 @@
 
 =head1 NAME
 
-00-signatures.pl - (( TODO insert brief description ))
+00-signatures.pl - perl subroutine signatures
 
 =head1 SYNOPSIS
 
