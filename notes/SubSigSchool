@@ -22,3 +22,162 @@ Aside: { $a $b }, sort, pairwise.
 
 
 ===
+
+
+-*- mode: grep; default-directory: "~/End/Cave/RakuStudy/Wall/raku-study/bin/" -*-
+Grep started at Mon Dec 28 12:15:41
+
+find . -type f -exec grep  -inH --null signature \{\} \;
+./2021apr18/slurpy_array_param.raku:7:# https://docs.raku.org/type/Signature
+./2021apr18/slurpy_hash_signatures.raku:3:# slurpy_hash_signatures.raku            18 Apr 2021 
+./2021apr18/slurpy_hash_signatures.raku:42:# Question: what sub signature syntax gives you behavior like
+./2021apr18/slurpy_hash_signatures.raku:48:# From Elizabeth Mattijsen, "How subroutine signatures work in Perl 6",  2018sep12 
+./2021apr18/slurpy_hash_signatures.raku:49:#   https://opensource.com/article/18/9/signatures-perl-6
+./2021apr18/slurpy_hash_signatures.raku:91:## creating signature 
+
+./2021apr18/slurpy_list_of_int_sigs.raku:36:    #  Calling h(Int, Int, Int) will never work with declared signature (Int @a)
+./2021apr25/bg_stuff.raku:8:for @a -> [$first, $second] {  ## some languages call this "pattern matching"?  A pattern in the signature.
+./2021dec19/mod_div_coerce_to_int_sean_question.raku:37:# Calling infix:<div>(Int, Str) will never work with any of these multi signatures:
+./2021dec19/mod_div_coerce_to_int_sean_question.raku:43:# Calling infix:<div>(Num, Int) will never work with any of these multi signatures:
+./2021feb14/object_examine_with_introspector_role_to_get_menus_of_methods.pl6:248:# signature
+./2021feb14/object_examine_with_introspector_role_to_get_menus_of_methods.pl6:301:# signature
+./2021feb14/object_examine_with_introspector_role_to_get_menus_of_methods.pl6:334:# [gist unwrap onlystar cando raku gist soft candidates wrap package multi leave BUILDALL POSITIONS returns raku WHY of add_phaser fire_phasers has-phaser has-phasers fire_if_phasers phasers set_why BUILDALL cando Str Capture static_id new count POSITIONS signature returns assuming ACCEPTS prec of is-implementation-detail outer arity file line BUILDALL]
+./2021feb21/slurpy_family.pl6:16:# https://docs.raku.org/type/Signature#Slurpy_parameters
+./2021feb21/slurpy_family.pl6:201:# # https://docs.raku.org/type/Signature#Slurpy_parameters
+
+./2021feb28/caret_methods_on_all_types.raku:25:# ## (gist <anon> <anon> unwrap <anon> <anon> <anon> wrap <anon> <anon> soft <anon> <anon> candidates <anon> <anon> multi cando <anon> <anon> <anon> leave <anon> <anon> raku gist <anon> <anon> onlystar <anon> package <anon> BUILDALL set_why of WHY POSITIONS add_phaser <anon> fire_if_phasers has-phasers fire_phasers returns <anon> has-phaser phasers <anon> raku BUILDALL line signature POSITIONS <anon> <anon> <anon> <anon> assuming returns <anon> file count of cando ACCEPTS is-implementation-detail Capture new <anon> static_id Str arity prec outer BUILDALL)
+./2021feb28/caret_methods_on_all_types.raku:520:# Signature
+./2021feb28/caret_methods_on_all_types.raku:628:# X::Signature::NameClash
+./2021feb28/caret_methods_on_all_types.raku:629:# X::Signature::Placeholder
+./2021feb28/caret_methods_on_all_types.raku:648:# X::Syntax::Signature::InvocantMarker
+
+./2021jul11/round_to_nearest_100.raku:157:   than this signature-style:
+./2021jun20/deepmap_maybe_with_zip.raku:52:#    # Cannot resolve caller Numeric(Pair:D: ); none of these signatures match:
+
+./2021jun20/passing_junctions_to_subs.raku:112:# Using Mu in a signature has implications for Junction handling that aren't 
+
+./2021may30/matching_building_patterns_from_list_of_strings.raku:52:# Cannot resolve caller grep(Array:D: Str:D, Str:D); none of these signatures match:
+./2021oct10/md_subsets_limit_values_bad_value_methods_vs_subs.raku:36:    ## Cannot resolve caller speak(doris_day); none of these signatures match:
+
+./2021oct24/trial-cando.raku:9:# .signature.say for "foo".^can("comb")[0].cando: \(Cool, "o");
+./2021oct24/trial-cando.raku:13:.signature.say for "foo".^can("comb")[0].cando: \(Cool, "o");
+
+./2021sep26/multi_dispatch_brad_gilbert_factorial.raku:35:##    say turn_0_to_1(1);   # Cannot resolve caller turn_0_to_1(Int:D); none of these signatures match:
+./2021sep26/multi_dispatch_brad_gilbert_factorial.raku:43:##   say transform(2);   # Cannot resolve caller transform(Int:D); none of these signatures match:
+./2021sep26/multi_dispatch_int_collision.raku:23:#   Ambiguous call to 'speak(Int)'; these signatures all match:
+./2021sep26/multi_dispatch_intstr_with_int_and_str.raku:34:# Ambiguous call to 'mission(IntStr)'; these signatures all match:
+./2022aug07/container_comparison_op.raku:24:# # Cannot resolve caller infix:<=:=>(Mu:U); none of these signatures match:
+./2022aug07/container_comparison_op.raku:50:# Parameters with a '?' twigil, like '$?a', are not allowed in signatures.
+./2022aug07/container_comparison_op.raku:56:# signatures.
+./2022feb27/rob_classify_issue.raku:12:# Cannot resolve caller classify(Int:D: Int:D, Int:D, Int:D, Int:D, Int:D, Int:D); none of these signatures match:
+
+./2022jul24/dollar_slash_in_sub_signature.raku:3:# dollar_slash_in_sub_signature.raku            23 Jul 2022 
+
+./2022jul24/simple_make_made_games.raku:36:    # See:   dollar_slash_in_sub_signature.raku
+./2022jul24/simple_make_made_games.raku:42:    ## Calling make(Str, Str, Str) will never work with declared signature (Mu \made)
+./2022jun05/rob_ransbottom-comma_equals_hash_assignment.raku:100:distro::signature=
+./2022jun05/rob_ransbottom-comma_equals_hash_assignment.raku:110:kernel::signature=
+./2022jun19/rob_ransbottom_comma_equals_hash_bug.raku:106:distro::signature=
+./2022jun19/rob_ransbottom_comma_equals_hash_bug.raku:116:kernel::signature=
+
+./2022oct09/scopes_and_the_topic.raku:7:sub stuff ($_) {  # need $_ in signature
+./2022oct09/scopes_and_the_topic.raku:16:    # Calling map() will never work with signature of the proto ($, |)
+./2022oct09/scopes_and_the_topic.raku:43:           # Calling sideways(Mu) will never work with declared signature ()
+./2022oct23/binding_non_positional_to_add_sigil.raku:59:    # Calling mutable(Int, Int, Int) will never work with any of these multi signatures:
+./2023may21/pointy_blocks_in_messaging.raku:13:    # https://stackoverflow.com/questions/75710748/why-use-double-semicolon-in-raku-function-signature
+./2023nov19/complex_signatures.raku:3:# complex_signatures.raku            19 Nov 2023 
+./2023nov19/complex_signatures.raku:69:#   please use whitespace if you meant a subsignature for unpacking,
+./2023nov19/complex_signatures.raku:70:#   or use the :() form if you meant to add signature info to the function's type
+
+./2024oct20/array_typology.raku:27:# Cannot resolve caller BIND-POS(Array[Int]:D: Int:D, Str:D); none of these signatures matches:
+./2024oct20/remedial_typology.raku:73:#     # Calling foo(Positional[Array[Int]]) will never work with declared signature (Int @a)
+./2024sep22/dollar_paren_huh.raku:14:# # intended to be part of a signature?
+./2025apr27/smiley_sigs.raku:6:## Bruce example, doing signature introspection:
+./2025apr27/smiley_sigs.raku:8:## raku -e 'sub foo ( Int:D $n ) {...}; my $p1 = &foo.signature.params[0]; say $p1.type; say $p1.modifier;'
+./2025apr27/smiley_sigs.raku:12:my $p1 = &foo.signature.params[0];
+./2025apr27/smiley_sigs.raku:21:my $p1 = &bar.signature.params[0];
+
+./2025dec21/binding_and_pointy_block_loops.raku:22:    ## Too few positionals passed to '<anon>'; expected 4 arguments but got 3 in sub-signature
+
+./2025jul13/duckmap.raku:25:## so putting some sort of Int signature restriction makes it work
+./2025jul13/duckmap_vs_deepmap_recursion.raku:21:## Calling summation(Int) will never work with declared signature (@n) 
+./DeepMap/deepmap_test_experiments.raku:21:    # ## Cannot resolve caller infix:<eqv>(); none of these signatures matches: ...
+./DeepMap/destructuring_with_and_without_pairs.raku:35:# # Too few positionals passed to '<anon>'; expected 2 arguments but got 0 in sub-signature
+./DeepMap/destructuring_with_and_without_pairs.raku:55:# # Too few positionals passed to '<anon>'; expected 2 arguments but got 0 in sub-signature
+./DeepMap/destructuring_with_and_without_pairs.raku:60:##   Destructuring uses same logic as signatures.
+./DeepMap/destructuring_with_and_without_pairs.raku:69:# ## Too few positionals passed to '<anon>'; expected 4 arguments but got 0 in sub-signature
+
+./MultiDispatch/a_is_for_arity.pl:30:use feature "signatures";
+./MultiDispatch/a_is_for_arity.pl:31:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+./MultiDispatch/broken_a_is_for_arity.pl:30:use feature "signatures";
+./MultiDispatch/broken_a_is_for_arity.pl:31:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+./MultiDispatch/d_is_for_destructuring.pl:31:use feature "signatures";
+./MultiDispatch/d_is_for_destructuring.pl:32:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+
+./MultiDispatch/e_is_for_essentials.pl:30:use feature "signatures";
+./MultiDispatch/e_is_for_essentials.pl:31:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+./MultiDispatch/e_is_for_essentials.pl:80:Without the explicit feature "signatures", you get this LTA warning:
+./MultiDispatch/e_is_for_essentials.pl:84:(I thought using Multi::Dispatch would turn on the signatures feature, 
+
+./MultiDispatch/f_is_for_faucaultivity.pl:30:use feature "signatures";
+./MultiDispatch/f_is_for_faucaultivity.pl:31:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+
+./MultiDispatch/first_example_docs.raku:22:#     ## Too many positionals passed to 'first'; expected 1 argument but got 3 in sub-signature
+
+./MultiDispatch/happy_birthday-from_docs.raku:37:# is raku-specific:  the signature asks for two *pairs* (the third is optional)
+./MultiDispatch/happy_birthday-from_docs.raku:50:  # happy-birthday('Godzilla!'); # Calling happy-birthday(Str) will never work with declared signature ()
+./MultiDispatch/older_the_i_rule-doesnt_rule.raku:18:speak(7);  # Cannot resolve caller speak(Int:D); none of these signatures matches:
+./MultiDispatch/the_i_rule-doesnt_rule.pl:30:use feature "signatures";
+./MultiDispatch/the_i_rule-doesnt_rule.pl:31:no warnings 'experimental::signatures';  ## needed up to perl 5.36
+
+./MultiDispatch/the_i_rule-doesnt_rule.raku:17:# Ambiguous call to 'speak(Str)'; these signatures all match:
+./leland_numbers_inventing_new_operators.pl6:136:# Cannot resolve caller infix(Hyper:D: ); none of these signatures match:
+./leland_numbers_inventing_new_operators.pl6:146:# Calling infix:<䑄>(Int, Int) will never work with any of these multi signatures:
+./leland_numbers_inventing_new_operators.pl6:151:# Calling infix:<䑄>(Int, Int) will never work with any of these multi signatures:
+./perl6_and_or_or_operators.pl6:31:# Cannot resolve caller infix:«~<»(Buf:D, Int:D); none of these signatures match:
+./2026apr12/sub_array_hash.raku:20:## Calling mission(Associative, Associative) will never work with declared signature (@a1, %h2)
+./2026apr12/sub_array_hash.raku:23:## Calling mission(Positional, Positional) will never work with declared signature (@a1, %h2)
+./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hammer); none of these signatures matches:
+
+./2026jul26/counts_zero_plus_grep_bg.pl:33:use feature 'signatures';  # introduced 5.20
+./2026jul26/ja_example_front_page.raku:16:# intended to be part of a signature?
+./2026sep13/list_of_array_assignment.raku:57:    ## Can swap arrays using binding and a weirdo signature assign,
+./SubSigSchool/50-signature_objects.raku:4:# Guide to signature literals
+./SubSigSchool/50-signature_objects.raku:5:#  https://docs.raku.org/language/signatures
+./SubSigSchool/50-signature_objects.raku:41:# # ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku
+./SubSigSchool/50-signature_objects.raku:49:# # ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku
+./SubSigSchool/50-signature_objects.raku:51:# # at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku:43
+./SubSigSchool/50-signature_objects.raku:55:## Q: is there a way to use "Standalone Signature object"
+./SubSigSchool/50-signature_objects.raku:56:## as a sub signature?
+./SubSigSchool/50-signature_objects.raku:88:# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku
+./SubSigSchool/50-signature_objects.raku:99:# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku
+./SubSigSchool/50-signature_objects.raku:101:# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/50-signature_objects.raku:91
+./SubSigSchool/00-signatures.pl:2:# 00-signatures.pl                   doom@kzsu.stanford.edu
+./SubSigSchool/00-signatures.pl:7:00-signatures.pl - perl subroutine signatures
+./SubSigSchool/00-signatures.pl:11:  00-signatures.pl -[options] [arguments]
+./SubSigSchool/00-signatures.pl:17:B<00-signatures.pl> is a script to explore the basics or perl subroutine signatures.
+./SubSigSchool/00-signatures.pl:22:use feature 'signatures';  # introduced 5.20, on by default 5.36
+./SubSigSchool/01-signatures.raku:4:# ~/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/01-signatures.raku
+
+
+
+
+
+
+
+
+
+
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:4:# ~/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:6:# "Signature literals"
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:7:#  https://docs.raku.org/language/signatures
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:30:{   ## The .signature method can extract a signature:
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:40:    say $stuff.signature;  # ($a, $b)
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:50:{ ## Can you perhaps, use the .signature call as an lvalue (No.)
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:56:    $stuff.signature = $sig
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:59:# ===SORRY!=== Error while compiling /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:61:# intended to be part of a signature?
+./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:62:# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku:42
+./2026dec20/code_introspection.raku:15:say $c3.signature;  # ($input)
+
+Grep finished with matches found at Mon Dec 28 12:15:46, duration 5.10 s
