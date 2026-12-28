@@ -159,15 +159,6 @@ find . -type f -exec grep  -inH --null signature \{\} \;
 ./SubSigSchool/00-signatures.pl:22:use feature 'signatures';  # introduced 5.20, on by default 5.36
 ./SubSigSchool/01-signatures.raku:4:# ~/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/01-signatures.raku
 
-
-
-
-
-
-
-
-
-
 ./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:4:# ~/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku
 ./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:6:# "Signature literals"
 ./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:7:#  https://docs.raku.org/language/signatures
@@ -180,4 +171,4 @@ find . -type f -exec grep  -inH --null signature \{\} \;
 ./SubSigSchool/51-signature_objects_and_anonymous_subs.raku:62:# at /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/51-signature_objects_and_anonymous_subs.raku:42
 ./2026dec20/code_introspection.raku:15:say $c3.signature;  # ($input)
 
-Grep finished with matches found at Mon Dec 28 12:15:46, duration 5.10 s
+===
