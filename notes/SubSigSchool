@@ -137,7 +137,7 @@ find . -type f -exec grep  -inH --null signature \{\} \;
 ./perl6_and_or_or_operators.pl6:31:# Cannot resolve caller infix:«~<»(Buf:D, Int:D); none of these signatures match:
 ./2026apr12/sub_array_hash.raku:20:## Calling mission(Associative, Associative) will never work with declared signature (@a1, %h2)
 ./2026apr12/sub_array_hash.raku:23:## Calling mission(Positional, Positional) will never work with declared signature (@a1, %h2)
-./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hammer); none of these signatures matches:
+o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hammer); none of these signatures matches:
 
 ./2026jul26/counts_zero_plus_grep_bg.pl:33:use feature 'signatures';  # introduced 5.20
 ./2026jul26/ja_example_front_page.raku:16:# intended to be part of a signature?
