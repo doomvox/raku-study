@@ -14,4 +14,8 @@ later access.
 An alternate behavior (check Raku) would be to *disable* @_ passing if
 there's a signature in use.
 
+Then there's prototypes in p5-- which I sort of like, though they've 
+been semi-deprecated for a while.  
+
+
 ===
