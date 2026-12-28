@@ -18,7 +18,7 @@ Then there's prototypes in p5-- which I sort of like, though they've
 been semi-deprecated for a while.  Some syntactic ambiguity about how
 to use them now, partly resolved by a new syntax that's easier to get right.
 
-Aside: { $a $b }, sort, pairwise
+Aside: { $a $b }, sort, pairwise.
 
 
 ===
