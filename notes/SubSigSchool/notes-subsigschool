@@ -235,3 +235,13 @@ Q: if you don't have "use feature 'signatures'", can you still use the new :prot
            sub mygrep (&@)         mygrep { /foo/ } $x, $y, $z
            sub myrand (;$)         myrand 42
            sub mytime ()           mytime
+
+
+       This  means  that a
+       recursive function with a  prototype  has  to  be  predeclared  for  the
+       prototype to take effect, like so:
+
+           sub foo($$);
+           sub foo($$) {
+               foo 1, 2;
+           }
