@@ -206,7 +206,7 @@ Q: if you don't have "use feature 'signatures'", can you still use the new :prot
        character.)  This will lead to somewhat confusing error messages.
 
 
-      If you declare either of
+       If you declare either of
 
            sub mypush (\@@)
            sub mypush :prototype(\@@)
