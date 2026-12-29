@@ -218,3 +218,20 @@ Q: if you don't have "use feature 'signatures'", can you still use the new :prot
        signatures.  In that case, a prototype can only be declared in the  form
        of an attribute.
 
+
+           Declared as             Called as
+
+           sub mylink ($$)         mylink $old, $new
+           sub myvec ($$$)         myvec $var, $offset, 1
+           sub myindex ($$;$)      myindex getstring(), "substr"
+           sub mysyswrite ($$$;$)  mysyswrite $buf, 0, length($buf) - $off, $off
+           sub myreverse (@)       myreverse $x, $y, $z
+           sub myjoin ($@)         myjoin ":", $x, $y, $z
+           sub mypop (\@)          mypop @array
+           sub mysplice (\@$$@)    mysplice @array, 0, 2, @pushme
+           sub mykeys (\[%@])      mykeys $hashref->%*
+           sub myopen (*;$)        myopen HANDLE, $name
+           sub mypipe (**)         mypipe READHANDLE, WRITEHANDLE
+           sub mygrep (&@)         mygrep { /foo/ } $x, $y, $z
+           sub myrand (;$)         myrand 42
+           sub mytime ()           mytime
