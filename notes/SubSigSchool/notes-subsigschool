@@ -193,3 +193,6 @@ Q: if you have some:
    sub NAME(PROTO) BLOCK
 
 Then add "use feature 'signatures'", what kind of errors?
+
+Q: if you don't have "use feature 'signatures'", can you still use the new :prototype() syntax?
+  sub NAME :prototype(PROTO) BLOCK
