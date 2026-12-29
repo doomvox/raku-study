@@ -172,3 +172,4 @@ o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hamm
 ./2026dec20/code_introspection.raku:15:say $c3.signature;  # ($input)
 
 ===
+
