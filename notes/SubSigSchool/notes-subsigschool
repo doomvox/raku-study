@@ -264,6 +264,7 @@ Could it be there's some existing feature that does what I want, like:
 
   sub dualmap($a, $b) :prototype($$) { ... }
 
+Eh.
 
 ===
 
