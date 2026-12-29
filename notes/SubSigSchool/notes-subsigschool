@@ -173,3 +173,8 @@ o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hamm
 
 ===
 
+
+           use feature 'signatures';
+           sub NAME(SIG) BLOCK                     # with signature
+           sub NAME :ATTRS (SIG) BLOCK             # with signature, attributes
+           sub NAME :prototype(PROTO) (SIG) BLOCK  # with signature, prototype
