@@ -245,3 +245,15 @@ Q: if you don't have "use feature 'signatures'", can you still use the new :prot
            sub foo($$) {
                foo 1, 2;
            }
+
+
+Cruft in Man perlsub (TODO report):
+
+       Some  folks  would  prefer  full alphanumeric prototypes.  Alphanumerics
+       have been intentionally left out of prototypes for the  express  purpose
+       of  someday  in the future adding named, formal parameters.  The current
+       mechanism's  main  goal  is  to  let  module  writers   provide   better
+       diagnostics   for   module   users.   Larry  feels  the  notation  quite
+       understandable to Perl programmers, and that it will not intrude greatly
+       upon the meat of the module, nor make it harder to read.  The line noise
+       is visually encapsulated into a small pill that's easy to swallow.
