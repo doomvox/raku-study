@@ -197,3 +197,10 @@ Then add "use feature 'signatures'", what kind of errors?
 Q: if you don't have "use feature 'signatures'", can you still use the new :prototype() syntax?
 
   sub NAME :prototype(PROTO) BLOCK
+
+       For  historical  reasons,
+       when  signatures  are  not  enabled,  any  opening parenthesis in such a
+       context will trigger very forgiving prototype parsing.  Most  signatures
+       will  be  interpreted as prototypes in those circumstances, but won't be
+       valid prototypes.  (A valid  prototype  cannot  contain  any  alphabetic
+       character.)  This will lead to somewhat confusing error messages.
