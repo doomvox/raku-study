@@ -173,6 +173,11 @@ o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hamm
 
 ===
 
+           sub NAME BLOCK                  # A declaration and a definition.
+           sub NAME(PROTO) BLOCK           #  ditto, but with prototypes
+           sub NAME : ATTRS BLOCK          #  with attributes
+           sub NAME(PROTO) : ATTRS BLOCK   #  with prototypes and attributes
+
 
            use feature 'signatures';
            sub NAME(SIG) BLOCK                     # with signature
