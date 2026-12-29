@@ -257,3 +257,6 @@ Cruft in Man perlsub (TODO report):
        understandable to Perl programmers, and that it will not intrude greatly
        upon the meat of the module, nor make it harder to read.  The line noise
        is visually encapsulated into a small pill that's easy to swallow.
+
+
+===
