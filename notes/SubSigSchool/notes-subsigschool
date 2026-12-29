@@ -173,6 +173,9 @@ o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hamm
 
 ===
 
+Mon  December 28, 2026  22:11  makossa
+
+
            sub NAME BLOCK                  # A declaration and a definition.
            sub NAME(PROTO) BLOCK           #  ditto, but with prototypes
            sub NAME : ATTRS BLOCK          #  with attributes
@@ -183,3 +186,10 @@ o./2026jun21/flat_function-01.raku:13:# Cannot resolve caller flat(List:D, :hamm
            sub NAME(SIG) BLOCK                     # with signature
            sub NAME :ATTRS (SIG) BLOCK             # with signature, attributes
            sub NAME :prototype(PROTO) (SIG) BLOCK  # with signature, prototype
+
+
+Q: if you have some:
+
+   sub NAME(PROTO) BLOCK
+
+Then add "use feature 'signatures'", what kind of errors?
