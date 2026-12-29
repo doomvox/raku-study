@@ -206,4 +206,15 @@ Q: if you don't have "use feature 'signatures'", can you still use the new :prot
        character.)  This will lead to somewhat confusing error messages.
 
 
+      If you declare either of
+
+           sub mypush (\@@)
+           sub mypush :prototype(\@@)
+
+       then mypush() takes arguments exactly like push() does.
+
+       If subroutine  signatures  are  enabled  (see  "Signatures"),  then  the
+       shorter  PROTO  syntax  is  unavailable,  because  it  would  clash with
+       signatures.  In that case, a prototype can only be declared in the  form
+       of an attribute.
 
