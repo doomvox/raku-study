@@ -18,13 +18,15 @@
 
 
 {
-    sub mission ($first, $second, @rest) {
+    sub mission ($first, $second, *@rest) {
         say "first: $first, second: $second, 1st rest: @rest[0]";
     }
 
     mission( 3, 9, 13, 86 ); #
 
-    mission( 3 );    # first: 3, second: 23
+    mission( 3, 9, 13 );    # 
+
+    mission( 3, 9, 13 );    # 
 
     # mission();
     ## Calling mission() will never work with declared signature ($first, $second = 23)
