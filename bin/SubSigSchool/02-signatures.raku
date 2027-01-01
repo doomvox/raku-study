@@ -22,7 +22,7 @@
         say "first: $first, second: $second, 1st rest: @rest[0]";
     }
 
-    mission( 3, 9 ); # first: 3, second: 9
+    mission( 3, 9, 13 ); # first: 3, second: 9
 
     mission( 3 );    # first: 3, second: 23
 
