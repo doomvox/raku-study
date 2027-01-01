@@ -7,9 +7,9 @@ sub mission ($first, $second = 23) {
     say "first: $first, second: $second";
 }
 
-mission( 3, 9 );
+mission( 3, 9 ); # first: 3, second: 9
 
-mission( 3 );
+mission( 3 );    # first: 3, second: 23
 
 
-# mission(  );
+mission(  );
