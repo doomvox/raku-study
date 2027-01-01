@@ -3,3 +3,6 @@
 # /home/doom/End/Cave/RakuStudy/Wall/raku-study/bin/SubSigSchool/02-signatures.raku
 # Friday January  1, 2027  12:34 AM
 
+sub mission ($first, $second = 23) {
+    say "first: $first, second: $second";
+}
