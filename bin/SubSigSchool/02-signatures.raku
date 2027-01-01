@@ -40,7 +40,5 @@
 
     mission( 3, 9, 13 );     # first: 3, second: 9, 1st rest: 13
 
-    mission( 3, 9 );    
-    # Use of uninitialized value element of type Any in string context.
-    # first: 3, second: 9, 1st rest: 
+
 }
