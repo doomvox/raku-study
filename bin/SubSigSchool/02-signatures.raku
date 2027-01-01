@@ -28,6 +28,5 @@
 
     mission( 3, 9 );    # 
 
-    # mission();
-    ## Calling mission() will never work with declared signature ($first, $second = 23)
+
 }
