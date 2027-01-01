@@ -40,5 +40,6 @@
 
     mission( 3, 9, 13 );     # first: 3, second: 9, 1st rest: 13
 
+    mission( 3,  );     # first: 3, second: 9, 1st rest: 13
 
 }
