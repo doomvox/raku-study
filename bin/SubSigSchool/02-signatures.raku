@@ -31,7 +31,8 @@
     # first: 3, second: 9, 1st rest: 
 }
 
-# wondered vaguely if a default value would mess with the slurpy array-- A: no, not at all
+# wondered if a default value might mess with the slurpy array:
+# A: no, not at all
 {
     sub mission ($first, $second = 23, *@rest) {
         say "first: $first, second: $second, 1st rest: @rest[0]";
