@@ -19,7 +19,7 @@
 
 {
     sub mission ($first, $second, @rest) {
-        say "first: $first, second: $second";
+        say "first: $first, second: $second, 1st rest: @rest[0]";
     }
 
     mission( 3, 9 ); # first: 3, second: 9
