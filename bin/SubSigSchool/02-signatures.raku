@@ -11,4 +11,5 @@ mission( 3, 9 ); # first: 3, second: 9
 
 mission( 3 );    # first: 3, second: 23
 
-mission();
+# mission();
+## Calling mission() will never work with declared signature ($first, $second = 23)
